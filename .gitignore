@@ -1,0 +1,15 @@
+# User avatar assets
+assets/avatar/*.png
+
+# User reference covers
+assets/reference-covers/*
+!assets/reference-covers/.gitkeep
+
+# User replication records
+references/replication-records/*.md
+!references/replication-records/README.md
+!references/replication-records/TEMPLATE.md
+
+# OS files
+Thumbs.db
+.DS_Store

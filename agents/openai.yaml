@@ -1,0 +1,8 @@
+interface:
+  display_name: "爆款封面复刻出图"
+  short_description: "固定人像，先给 5 个标题，再按参考图或历史风格生成封面。"
+  icon_large: "./assets/cover-skill.png"
+  brand_color: "#667BFF"
+  default_prompt: "使用 $video-cover-from-reference。先判断我有没有给参考封面图；有就拆图复刻，没有就让我选择历史风格。先给我 5 个标题候选，我确认后再出图。"
+policy:
+  allow_implicit_invocation: true
